@@ -1,0 +1,5 @@
+.env
+venv
+__pycache__
+imagenette2-160
+imagenette2-160.tgz

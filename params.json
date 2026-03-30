@@ -1,0 +1,9 @@
+{
+    "lr": 0.01,
+    "batch_size": 32,
+    "seed": 42,
+    "epochs": 10,
+    "criterion": "cross_entropy",
+    "optimizer": "sgd",
+    "momentum": 0.9
+}
